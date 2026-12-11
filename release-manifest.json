@@ -1,5 +1,5 @@
 {
-  "content_revision": "2026-10-20.3",
+  "content_revision": "2026-12-11.1",
   "source_plan_revision": 5,
   "mode": "public",
   "base_path": "",
@@ -14,9 +14,14 @@
     "/en/research/irregular-arrays/",
     "/en/research/wide-scan/",
     "/en/publications/zhao-2025-rings/",
+    "/en/publications/liu-2026-brsum/",
     "/en/publications/zhao-2025-attitude/",
+    "/en/publications/zhao-2025-apcap/",
     "/en/publications/zhao-2024-tiling/",
     "/en/publications/zhao-2023-caterpillar/",
+    "/en/publications/zhao-2023-aces/",
+    "/en/publications/zhao-2026-binarization/",
+    "/en/publications/wei-2026-aep/",
     "/zh/",
     "/zh/research/",
     "/zh/publications/",
@@ -26,9 +31,14 @@
     "/zh/research/irregular-arrays/",
     "/zh/research/wide-scan/",
     "/zh/publications/zhao-2025-rings/",
+    "/zh/publications/liu-2026-brsum/",
     "/zh/publications/zhao-2025-attitude/",
+    "/zh/publications/zhao-2025-apcap/",
     "/zh/publications/zhao-2024-tiling/",
-    "/zh/publications/zhao-2023-caterpillar/"
+    "/zh/publications/zhao-2023-caterpillar/",
+    "/zh/publications/zhao-2023-aces/",
+    "/zh/publications/zhao-2026-binarization/",
+    "/zh/publications/wei-2026-aep/"
   ],
   "assets": [
     {
@@ -59,8 +69,13 @@
   ],
   "publication_ids": [
     "zhao-2025-rings",
+    "liu-2026-brsum",
     "zhao-2025-attitude",
+    "zhao-2025-apcap",
     "zhao-2024-tiling",
-    "zhao-2023-caterpillar"
+    "zhao-2023-caterpillar",
+    "zhao-2023-aces",
+    "zhao-2026-binarization",
+    "wei-2026-aep"
   ]
 }
