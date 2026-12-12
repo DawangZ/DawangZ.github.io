@@ -12,3 +12,72 @@
 .portrait{object-position:74% 50%}
 
 .paper-header{max-width:1020px}.paper-header h1{font-size:clamp(28px,4vw,46px);line-height:1.23;overflow-wrap:anywhere}.paper-header .paper-authors{font-size:16px;margin-bottom:10px}.paper-header .paper-venue{font-size:14px;margin-bottom:18px}.paper-page .article-content{min-width:0}.paper-page [data-author-abstract]{font-size:17px;line-height:1.9}.paper-header .pub-links a{overflow-wrap:anywhere;min-width:0}
+
+/* Homepage */
+.hero { padding: 48px 0 52px; grid-template-columns: 1fr 1.1fr; gap: 55px; }
+.hero .role { margin-bottom: 18px; }
+.hero .lead { font-size: 19px; margin-bottom: 0; }
+.hero .bio-strip { gap: 15px; margin-top: 18px; }
+.hero .portrait { width: 60px; height: 66px; border-radius: 50%; }
+.hero .button.primary { background: #153f3f; }
+.hero .button.primary:hover { background: #275955; }
+.beam {
+  background: radial-gradient(ellipse at 50% 70%, #1d504d, #102e33 83%);
+  color: #ecfaf5;
+  margin: 0;
+  min-width: 0;
+  padding: 22px 24px 16px;
+  border-radius: 5px;
+}
+.beam figcaption, .scan { display: flex; align-items: center; gap: 14px; font-size: 14px; }
+.beam figcaption { justify-content: space-between; flex-wrap: wrap; gap: 4px; }
+.beam figcaption span + span { color: #c0d7d1; font-size: 12px; }
+.beam canvas { display: block; width: 100%; margin: 12px 0 0; }
+.scan { border-top: 1px solid #486562; padding-top: 10px; }
+.scan input { flex: 1; min-width: 0; margin: 0; height: 44px; cursor: pointer; accent-color: #ffc982; }
+.scan input:focus-visible { outline-color: #ffc982; }
+.scan output { min-width: 46px; color: #ffc982; text-align: right; font: 20px var(--serif); }
+.papers { padding-top: 42px; }
+.papers .section-head { flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 26px; }
+.papers .section-subtitle { font-size: 16px; color: #385457; }
+.feature.pub-row { grid-template-columns: 106px 1fr; gap: 24px; padding-block: 26px; border-top: 1px solid var(--line); }
+.feature .pub-year { font: 25px var(--serif); color: var(--ink); }
+.feature .state { display: block; margin-top: 8px; font: 13px var(--sans); color: var(--muted); }
+.state.accepted { color: #146149; font-weight: 600; }
+.state.under_review { color: #905420; }
+.question { color: #21675a; font-size: 15px; margin-bottom: 6px; font-weight: 500; }
+.feature .pub-title { font: 24px/1.33 var(--serif); letter-spacing: -.012em; text-wrap: pretty; }
+.feature .pub-venue { font-size: 13px; margin: 0; }
+.paper-doi { margin-left: 8px; white-space: nowrap; }
+.paper-doi .arrow { font-size: 14px; }
+.paper-index { margin-bottom: 8px; }
+.paper-index + div .feature:first-child { border-top: 0; }
+.paper-index summary { display: flex; align-items: center; gap: 14px; padding: 15px 18px; background: #e9f0ed; cursor: pointer; color: #164e49; }
+.paper-index summary::-webkit-details-marker { display: none; }
+.paper-index summary::after { content: '+'; margin-left: auto; font: 24px var(--serif); }
+.paper-index[open] summary::after { content: '−'; }
+.paper-index ul { padding: 0; margin: 0; }
+.paper-index li { display: grid; grid-template-columns: 106px 1fr 150px; gap: 24px; padding: 17px 0; align-items: baseline; font-size: 16px; line-height: 1.5; }
+.paper-index li + li { border-top: 1px solid var(--line); }
+.paper-index small, .paper-index span { color: var(--muted); font-size: 14px; }
+.paper-index small { text-align: right; }
+@media(max-width: 1000px) {
+  .hero { gap: 26px; }
+  .beam { padding: 18px 15px 10px; }
+}
+@media(max-width: 767px) {
+  .hero { grid-template-columns: 1fr; padding: 30px 0; }
+  .beam { max-width: 540px; width: 100%; justify-self: center; }
+  .feature.pub-row { display: block; padding-block: 20px; }
+  .feature .pub-year { display: flex; align-items: center; gap: 12px; font-size: 19px; margin-bottom: 10px; }
+  .feature .state { margin: 0; }
+  .feature .pub-title { font-size: 21px; }
+  .papers .section-head .text-link { padding: 0; font-size: 14px; }
+  .papers .section-head { margin-bottom: 10px; }
+  .paper-index summary { padding: 12px; gap: 8px; flex-wrap: wrap; font-size: 15px; }
+  .paper-index summary span { font-size: 12px; }
+  .paper-index li { grid-template-columns: 42px 1fr; gap: 6px; padding: 14px 4px; }
+  .paper-index small { grid-column: 2; text-align: left; }
+}
+@media print { .beam { display: none; } }
+

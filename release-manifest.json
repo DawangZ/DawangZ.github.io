@@ -1,5 +1,5 @@
 {
-  "content_revision": "2026-12-12.2",
+  "content_revision": "2026-12-12.3",
   "source_plan_revision": 5,
   "mode": "public",
   "base_path": "",
@@ -43,13 +43,13 @@
   "assets": [
     {
       "path": "/assets/style.css",
-      "bytes": 18341,
-      "sha256": "f3835edc6fc03bc4654799b5f45963dbb3ba24436e3d46d145a53809ee274336"
+      "bytes": 22260,
+      "sha256": "1e18b33eb6ef7a2bbed254ba1a9cb93995cd921d5230868b463e05728c2ecc57"
     },
     {
       "path": "/assets/app.js",
-      "bytes": 3452,
-      "sha256": "1d1ff3759c1016fda93fa1a38fa1f44076e3821ef3d7f8059dc1927b044c351b"
+      "bytes": 6583,
+      "sha256": "8d25b024642798a92400492b2674c28690b11caf5ff1adf676d484cbbfb0efc2"
     },
     {
       "path": "/assets/portrait.webp",
